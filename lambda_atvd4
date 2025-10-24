@@ -1,0 +1,6 @@
+valor = int(input("digite o valor do lado do quadrado"))
+
+#numeros = [-2,]
+quadrado = lambda x: x * x
+
+print(quadrado(valor))

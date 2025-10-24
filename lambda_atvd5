@@ -1,0 +1,4 @@
+valor = int(input("digite o valor do salario"))
+
+reajuste = lambda x: x * 0,15 = valor
+print(reajuste(valor))
